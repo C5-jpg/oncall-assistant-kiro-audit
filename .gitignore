@@ -1,0 +1,21 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+
+# Tooling
+.cache/
+.pytest_cache/
+.idea/
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
+.vercel
